@@ -44,8 +44,8 @@ window.GODLY_WORDS = {
 "The MC, the caterer, the driver, the decorator. If something needs fixing, that's our job, not yours.":["MC, utegura amafunguro, umushoferi, utaka. Iyo hari igikeneye gukosorwa, ni akazi kacu, si akawe.","Le MC, le traiteur, le chauffeur, le décorateur. S'il y a un souci à régler, c'est notre travail, pas le vôtre."],
 "See our services":["Reba serivisi zacu","Voir nos services"],
 
-"See all our contacts":["Reba uko watwandikira","Voir tous nos contacts"],"Photo credits":["Abafotoye","Crédits photo"],
-"The photos listed here are library photos, some from Rwanda and some from elsewhere. They do not show events run by Godly Events, and the people in them have no connection with us. Some are cropped.":["Amafoto ari kuri uru rutonde ni amafoto rusange, amwe ni ayo mu Rwanda andi ni ayo ahandi. Ntagaragaza ibirori byateguwe na Godly Events, kandi abantu bayagaragaramo nta sano bafitanye natwe. Amwe yarakaswe.","Les photos de cette liste viennent de banques d'images, certaines du Rwanda et d'autres d'ailleurs. Elles ne montrent pas d'événements organisés par Godly Events, et les personnes visibles n'ont aucun lien avec nous. Certaines sont recadrées."],
+"See all our contacts":["Reba uko watwandikira","Voir tous nos contacts"],
+
 
 "We're sorry for your loss. Choose what you'd like us to take care of, and we'll talk through the rest with you.":["Mwihangane. Hitamo ibyo mwifuza ko tubafasha, ibindi tuzabiganiraho.","Toutes nos condoléances. Choisissez ce que vous souhaitez nous confier, nous verrons le reste ensemble."],
 "Event":["Ibirori","Événement"],
